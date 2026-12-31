@@ -16,7 +16,10 @@ Application e-commerce fictive "DrMad" permettant de gérer une boutique de viru
 
 ## Installation
 
+Le code se trouve dans le dossier `Bureau/S3/dev web`. Il faut Node.js 20.19 ou plus récent.
+
 ```bash
+cd "Bureau/S3/dev web"
 npm install
 ```
 
@@ -29,6 +32,8 @@ npm run dev
 L'application sera accessible sur `http://localhost:5173`
 
 ## Structure du projet
+
+Dans `Bureau/S3/dev web` :
 
 ```
 src/
